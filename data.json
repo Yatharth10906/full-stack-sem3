@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "name": "Admin",
+      "email": "admin@waste.com",
+      "salt": "79365b26575c2744",
+      "password": "79153449d233f92b046f8787a25149c9e3fbb970e3a4236032f7e1fd6b7291be",
+      "role": "admin"
+    },
+    {
+      "name": "Yatharth Singh",
+      "email": "yatharth.singh1006@gmail.com",
+      "salt": "62e77cf6e5b47510",
+      "password": "383070ba901bdb486952775667ca61f5d3fd62834dd23bb4c567fb8b8a4881b4",
+      "role": "user"
+    }
+  ],
+  "reports": [
+    {
+      "id": 1,
+      "type": "Illegal dumping",
+      "location": "crossing republik",
+      "details": "illegal dumping ariund the round about",
+      "status": "In Progress",
+      "email": "yatharth.singh1006@gmail.com",
+      "name": "Yatharth Singh",
+      "date": "21/12/2026"
+    }
+  ]
+}
